@@ -2,9 +2,9 @@
 
 **Ultra-fast CLI & Git pre-commit scanner that stops AI API keys, LLM tokens, and sensitive prompts from ever leaving your machine.**
 
-[![Download PS1](https://shields.io)](https://github.com)
-[![Download MSI](https://shields.io)](https://github.com)
-[![Release](https://shields.io)](https://github.com)
+[![Download PS1](https://shields.io)](https://github.com/hilligy262/ai-secret-guard/releases/download/v1.0.0/install.ps1)
+[![Download MSI](https://shields.io)](https://github.com/hilligy262/ai-secret-guard/releases/download/v1.0.0/ai-secret-guard-x64.msi)
+[![Release](https://shields.io)](https://github.com/hilligy262/ai-secret-guard/releases/)
 
 ---
 
